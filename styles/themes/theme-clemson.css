@@ -1,0 +1,51 @@
+:root {
+    /* =========================
+       CORE BACKGROUNDS
+       Clemson dark / purple base
+    ========================= */
+  
+    --bg-main: #0f0b14;        /* deep Clemson purple-black */
+    --bg-panel: #1a1423;      /* panels / tiles */
+    --bg-hover: #261c33;      /* hover / focus fill */
+    --bg-alt: #20182b;        /* episode rows */
+  
+    /* =========================
+       TEXT
+    ========================= */
+  
+    --text-main: #ffffff;
+    --text-muted: #c9c2d3;
+  
+    /* =========================
+       ACCENTS (CLEMSON ORANGE & PURPLE)
+    ========================= */
+  
+    --accent-primary: #f56600;     /* Clemson orange */
+    --accent-secondary: #522d80;   /* Clemson purple */
+    --accent-focus: #f56600;
+  
+    /* =========================
+       TILE GRADIENT
+    ========================= */
+  
+    --tile-grad-start: #241a30;
+    --tile-grad-end: #120c18;
+  
+    /* =========================
+       CONTROL MENU
+    ========================= */
+  
+    --menu-bg: #0c0811;       /* slightly darker than panels */
+    --menu-text: #ffffff;
+  
+    /* =========================
+       LOGO SLOT
+    ========================= */
+    --menu-logo: url("../assets/clemson-paw.png");
+  
+    /* =========================
+       OPTIONAL FOCUS GLOW
+    ========================= */
+  
+    --outline-soft: rgba(245, 102, 0, 0.55);
+}

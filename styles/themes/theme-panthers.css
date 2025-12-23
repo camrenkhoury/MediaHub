@@ -1,0 +1,50 @@
+:root {
+    /* =========================
+       CORE BACKGROUNDS
+       Panthers black / charcoal
+    ========================= */
+  
+    --bg-main: #0b0d10;        /* deep black */
+    --bg-panel: #14171c;      /* charcoal panels */
+    --bg-hover: #1e2229;      /* hover / focus fill */
+    --bg-alt: #191c22;        /* episode rows */
+  
+    /* =========================
+       TEXT
+    ========================= */
+  
+    --text-main: #ffffff;
+    --text-muted: #b5b9c3;
+  
+    /* =========================
+       ACCENTS (PANTHERS BLUE)
+    ========================= */
+  
+    --accent-primary: #0085ca;    /* Panthers blue */
+    --accent-secondary: #bfc0bf;  /* Panthers silver */
+    --accent-focus: #0085ca;
+  
+    /* =========================
+       TILE GRADIENT
+    ========================= */
+  
+    --tile-grad-start: #1a1f27;
+    --tile-grad-end: #0f1217;
+  
+    /* =========================
+       CONTROL MENU
+    ========================= */
+  
+    --menu-bg: #0a0c10;       /* darker than panels */
+    --menu-text: #ffffff;
+  
+    /* =========================
+       OPTIONAL FOCUS GLOW
+    ========================= */
+  
+    --outline-soft: rgba(0, 133, 202, 0.55);
+  
+    --menu-logo: url("../assets/panthers-mark.png");
+
+  }
+  
