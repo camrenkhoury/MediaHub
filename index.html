@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Media Launcher</title>
+
+  <!-- TV / Remote-safe scaling -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Prevent auto-formatting / zoom -->
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Base layout & components -->
+  <link rel="stylesheet" href="styles/main.css">
+
+  <!-- Active theme (swapped by JS) -->
+  <link
+    id="themeStylesheet"
+    rel="stylesheet"
+    href="styles/themes/theme-dark.css"
+  >
+</head>
+
+<body>
+  <main id="app">
+
+    <!-- =========================
+         SIDE CONTROL MENU
+    ========================== -->
+    <nav id="sideMenu" aria-label="View and Theme Options">
+      <button class="menu-item" data-view="grid">Grid View</button>
+      <button class="menu-item" data-view="list">List View</button>
+      <button class="menu-item" data-action="theme">Theme</button>
+    </nav>
+
+    <!-- =========================
+         HOME / SELECTION VIEW
+    ========================== -->
+    <section
+      id="home"
+      class="grid"
+      aria-label="Media Selection"
+    >
+      <!-- Media tiles injected by app.js -->
+    </section>
+
+    <!-- =========================
+         DETAIL / EPISODE VIEW
+    ========================== -->
+    <section
+      id="detail"
+      class="hidden"
+      aria-label="Episode Selection"
+    >
+      <header>
+        <button
+          id="backBtn"
+          class="back-button"
+          aria-label="Back to media selection"
+        >
+          ← Back
+        </button>
+      </header>
+
+      <div
+        id="episodeList"
+        role="list"
+        aria-label="Episode List"
+      >
+        <!-- Episodes injected by app.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+      THEME SELECTION VIEW
+  ========================== -->
+  <section
+  id="themes"
+  class="hidden grid"
+  aria-label="Theme Selection"
+  >
+  <!-- Theme tiles injected by JS -->
+  </section>
+
+  <!-- =========================
+       APPLICATION LOGIC
+  ========================== -->
+  <script src="scripts/app.js"></script>
+</body>
+</html>

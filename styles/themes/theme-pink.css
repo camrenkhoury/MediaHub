@@ -1,0 +1,46 @@
+:root {
+    /* =========================
+       CORE BACKGROUNDS
+    ========================= */
+  
+    --bg-main: #fff0f6;        /* soft blush background */
+    --bg-panel: #ffe1ec;      /* panels / tiles */
+    --bg-hover: #ffd1e3;      /* hover / focus fill */
+    --bg-alt: #ffe8f1;        /* episode rows */
+  
+    /* =========================
+       TEXT
+    ========================= */
+  
+    --text-main: #3a0d24;     /* deep rose text */
+    --text-muted: #7a3b56;
+  
+    /* =========================
+       ACCENTS (VERY PINK)
+    ========================= */
+  
+    --accent-primary: #ff4fa3;     /* strong pastel pink */
+    --accent-secondary: #ff9fc8;   /* soft highlight pink */
+    --accent-focus: #ff4fa3;
+  
+    /* =========================
+       TILE GRADIENT
+    ========================= */
+  
+    --tile-grad-start: #ffe8f1;
+    --tile-grad-end: #ffd6e6;
+  
+    /* =========================
+       SIDE MENU (CONTROL SURFACE)
+    ========================= */
+  
+    --menu-bg: #ffd1e3;       /* slightly darker than bg */
+    --menu-text: #3a0d24;    /* always readable */
+  
+    /* =========================
+       OPTIONAL EXTRAS
+    ========================= */
+  
+    --outline-soft: rgba(255, 79, 163, 0.6);
+  }
+  

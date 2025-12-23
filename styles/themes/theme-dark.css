@@ -1,0 +1,19 @@
+:root {
+    --bg-main: #0e0f12;
+    --bg-panel: #15171c;
+    --bg-hover: #1f222a;
+    --bg-alt: #1a1d23;
+
+    --menu-bg: #0b0d12;
+    --menu-text: #ffffff;
+  
+    --text-main: #ffffff;
+    --text-muted: #b0b3bb;
+  
+    --accent-primary: #4f8cff;
+    --accent-secondary: #9b6cff;
+  
+    --tile-grad-start: #1b1e26;
+    --tile-grad-end: #12141a;
+  }
+  
